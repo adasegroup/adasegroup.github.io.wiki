@@ -21,11 +21,11 @@ docker commit adase_website_env_setup adase/website:env
 
 * Run the container
 ```bash
-docker run --rm --name adase_website_env \
+docker run --rm -ti --init --name adase_website_env \
     --mount type=bind,source="$(pwd)",target=/adasegroup.github.io \
     -p $PORT:2000 \
     adase/website:env \
-    bash -c 'cd /adasegroup.github.io && gulp'
+    gulp --cwd /adasegroup.github.io
 ```
 
 * Connect to `localhost:$PORT`.
