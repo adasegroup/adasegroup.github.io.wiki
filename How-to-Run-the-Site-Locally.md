@@ -27,5 +27,6 @@ docker run --rm -ti --init --name adase_website_env \
     adase/website:env \
     gulp --cwd /adasegroup.github.io
 ```
+where `$PORT` is some free port on your host, e.g `12345`.
 
 * Connect to `localhost:$PORT`.
